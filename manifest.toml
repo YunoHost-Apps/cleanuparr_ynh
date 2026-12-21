@@ -7,7 +7,7 @@ name = "Cleanuparr"
 description.en = "Advanced download manager for the Servarr ecosystem"
 description.fr = "Gestionnaire avancé de téléchargements pour l'écosystème Servarr"
 
-version = "2.11.3~ynh1"
+version = "2.11.4~ynh1"
 
 maintainers = ["Jean-Benoit"]
 
@@ -48,10 +48,10 @@ ram.runtime = "512M"
     [resources.sources.main]
     in_subdir = true
     format = "zip"
-    amd64.url = "https://github.com/Cleanuparr/Cleanuparr/releases/download/v2.11.3/Cleanuparr-2.11.3-linux-amd64.zip"
-    amd64.sha256 = "45973b489ab18616c156836eabad567dd7be89f10696862cbe71ba9377da0ff6"
-    arm64.url = "https://github.com/Cleanuparr/Cleanuparr/releases/download/v2.11.3/Cleanuparr-2.11.3-linux-arm64.zip"
-    arm64.sha256 = "b59c9a784b7e673aeb44666711c24d8b48e604c667b45277d0b2f6656bf3e867"
+    amd64.url = "https://github.com/Cleanuparr/Cleanuparr/releases/download/v2.11.4/Cleanuparr-2.11.4-linux-amd64.zip"
+    amd64.sha256 = "e4a91efd170eb095dc95110d792880bcd46a533d40718a3fcd385690e0018a79"
+    arm64.url = "https://github.com/Cleanuparr/Cleanuparr/releases/download/v2.11.4/Cleanuparr-2.11.4-linux-arm64.zip"
+    arm64.sha256 = "a9f0244ed0f98e7311a81860500adc2f670650e4a1c521e742442a6ca69d1f5c"
 
     autoupdate.strategy = "latest_github_release"
     autoupdate.upstream = "https://github.com/Cleanuparr/Cleanuparr"
